@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mero-compute"
+version = "0.1.0.dev0"
+description = "Provider-neutral compute orchestration (early scaffold)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+mero-compute = "mero_compute.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
