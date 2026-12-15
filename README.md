@@ -39,6 +39,7 @@ flowchart TD
 - [Compute budget and expansion](docs/compute-budget.md)
 - [Provider implementation roadmap](docs/roadmap.md)
 - [Suzy full-duplex voice experiment](docs/experiments/duplex-voice.md)
+- [Sub-bit neural compression research (LittleBit / LittleBit-2)](docs/experiments/sub-bit-neural-compression.md)
 - [MCP integration](docs/mcp.md)
 
 ## First milestone
