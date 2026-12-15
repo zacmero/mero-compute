@@ -25,6 +25,8 @@ First priority: [full-duplex feasibility experiment](experiments/duplex-voice.md
 
 Test a single specialized small model against a simple baseline before adding multi-model cooperation. Measure correctness, latency, compute cost, memory overhead and whether collaboration beats one larger model. Preserve immutable episodic history while testing derived semantic links.
 
+- [Sub-bit neural compression](experiments/sub-bit-neural-compression.md): assess LittleBit-2 trained checkpoints and packed CPU/CUDA runtimes against size-matched conventional small models before making any claims about cooperative microreasoner efficiency.
+
 ### Creative and scientific workloads
 
 Use pinned workflows, model/data licenses, input seeds, provenance and checkpointing. Keep private or identifiable biological data and personal audio local unless explicit approval and compliant handling exist. Scientific experiments must distinguish replication from hypothesis and avoid clinical claims.
